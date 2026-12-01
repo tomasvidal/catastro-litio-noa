@@ -153,3 +153,13 @@ fecha,provincia,clave,nombre,evento,campo,antes,despues
 2026-11-28,jujuy,jujuy:2650 S 2020:MICAELA,MICAELA,cambio_etapa,etapa_administrativa,Solicitud de mina,Mina concedida
 2026-11-28,jujuy,jujuy:2650 S 2020:MICAELA,MICAELA,cambio_etapa,etapa_proyecto,Exploración,Explotación
 2026-11-28,jujuy,jujuy:2650 S 2020:MICAELA,MICAELA,cambio_mineral,minerales,Oro,Oro; Metales sin especificar
+2026-12-01,jujuy,jujuy:2793 S 2021:VICENTE,VICENTE,cambio_estado,estado,En trámite,Vigente
+2026-12-01,jujuy,jujuy:2793 S 2021:VICENTE,VICENTE,cambio_etapa,etapa_administrativa,Solicitud de mina,Mina concedida
+2026-12-01,jujuy,jujuy:2793 S 2021:VICENTE,VICENTE,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-01,jujuy,jujuy:2794 S 2021:MARIO 2,MARIO 2,cambio_estado,estado,En trámite,Vigente
+2026-12-01,jujuy,jujuy:2794 S 2021:MARIO 2,MARIO 2,cambio_etapa,etapa_administrativa,Solicitud de mina,Mina concedida
+2026-12-01,jujuy,jujuy:2794 S 2021:MARIO 2,MARIO 2,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-01,jujuy,jujuy:53 L 1992:ALICIA,ALICIA,cambio_estado,estado,Vacante,Vigente
+2026-12-01,jujuy,jujuy:53 L 1992:ALICIA,ALICIA,cambio_etapa,etapa_administrativa,Mina vacante solicitada,Mina concedida
+2026-12-01,jujuy,jujuy:78 L 1992:CARMEN ROSARIO 1 2 Y 3,"CARMEN ROSARIO 1, 2 Y 3",cambio_estado,estado,Vacante,Vigente
+2026-12-01,jujuy,jujuy:78 L 1992:CARMEN ROSARIO 1 2 Y 3,"CARMEN ROSARIO 1, 2 Y 3",cambio_etapa,etapa_administrativa,Mina vacante solicitada,Mina concedida
