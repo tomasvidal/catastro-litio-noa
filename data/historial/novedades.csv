@@ -163,3 +163,4 @@ fecha,provincia,clave,nombre,evento,campo,antes,despues
 2026-12-01,jujuy,jujuy:53 L 1992:ALICIA,ALICIA,cambio_etapa,etapa_administrativa,Mina vacante solicitada,Mina concedida
 2026-12-01,jujuy,jujuy:78 L 1992:CARMEN ROSARIO 1 2 Y 3,"CARMEN ROSARIO 1, 2 Y 3",cambio_estado,estado,Vacante,Vigente
 2026-12-01,jujuy,jujuy:78 L 1992:CARMEN ROSARIO 1 2 Y 3,"CARMEN ROSARIO 1, 2 Y 3",cambio_etapa,etapa_administrativa,Mina vacante solicitada,Mina concedida
+2026-12-02,jujuy,jujuy:3010 M 2022:,,cambio_estado,estado,En trámite,Vigente
