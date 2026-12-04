@@ -80,7 +80,7 @@ falló o si la actualización dejó de correr.
 
 ### La aplicación
 
-Tiene filtros por provincia, litio, grupo de mineral, etapa, estado, departamento y titular,
+Tiene filtros por provincia, litio, grupo de mineral, mineral, etapa, estado, departamento y titular,
 cuatro indicadores y cinco vistas:
 
 | Vista | Qué muestra |

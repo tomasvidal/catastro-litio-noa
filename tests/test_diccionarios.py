@@ -53,6 +53,6 @@ def test_diccionario_bien_formado():
 
 def test_etapas_y_estados_bien_formados():
     e = pd.read_csv(DICCIONARIOS / "etapas.csv", dtype=str, keep_default_na=False)
-    assert set(e["etapa_proyecto"]) <= {"Exploración", "Explotación", "Canteras y otros"}
+    assert set(e["etapa_proyecto"]) <= {"Cateo", "Exploración", "Explotación", "Canteras y otros"}
     s = pd.read_csv(DICCIONARIOS / "estados.csv", dtype=str, keep_default_na=False)
     assert set(s["estado"]) <= {"Vigente", "En trámite", "Vacante", "Anulado", "Con recurso", "Otro"}
