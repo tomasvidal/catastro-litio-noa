@@ -26,15 +26,18 @@ from catastro_noa.texto import clave
 
 SIN_GRUPO = "Sin mineral informado"
 SIN_ETAPA = "Sin etapa asignada"
-ETAPAS = ("Exploración", "Explotación", "Canteras y otros")  # orden de la leyenda; otras van al final
+ETAPAS = ("Cateo", "Exploración", "Explotación", "Canteras y otros")  # orden de la leyenda; otras van al final
 # Si el robot no registra ningun intento en estos dias, se avisa que la actualizacion se detuvo.
 # Alcanza tanto para la frecuencia diaria como para la semanal.
 DIAS_SIN_ACTUALIZAR = 8
-COLORES_ETAPA = {  # RGBA para el mapa; mismos tonos que la leyenda
-    "Exploración": [242, 183, 5, 150],
-    "Explotación": [235, 87, 87, 150],
+COLORES_ETAPA = {  # RGBA para el mapa; mismos tonos que la leyenda (COLORES_LEYENDA)
+    "Cateo": [250, 204, 21, 140],
+    "Exploración": [249, 115, 22, 150],
+    "Explotación": [168, 85, 247, 200],
     "Canteras y otros": [120, 160, 200, 120],
 }
+COLORES_LEYENDA = {"Cateo": "yellow", "Exploración": "orange", "Explotación": "violet",
+                   "Canteras y otros": "blue"}
 COLOR_SIN_ETAPA = [160, 160, 160, 110]
 EVENTOS = {
     "alta": "Alta",
@@ -57,6 +60,8 @@ MAPA, TABLA, NOVEDADES, BUSCAR, DESCARGAS = (
     ":material/map: Mapa", ":material/table: Tabla", ":material/history: Novedades",
     ":material/manage_search: Buscar expediente", ":material/cloud_sync: Descargas")
 SIN_CORRIDA = "⚪ Sin corrida"
+# Columnas que arma la app para filtrar y que no van en las descargas.
+COLUMNAS_INTERNAS = ["grupos", "lista_minerales", "titular_buscar", "provincia_nombre"]
 
 
 @st.cache_data(ttl="1h")
@@ -67,6 +72,7 @@ def cargar_base() -> pd.DataFrame:
     b["superficie_ha"] = pd.to_numeric(b["superficie_ha_calculada"], errors="coerce")
     b["tiene_litio"] = b["tiene_litio"].eq("True")
     b["grupos"] = b["grupos_minerales"].map(lambda s: s.split("; ") if s else [SIN_GRUPO])
+    b["lista_minerales"] = b["minerales"].map(lambda s: s.split("; ") if s else [])
     b["titular_buscar"] = b["titular"].map(clave).fillna("")
     return b
 
@@ -157,7 +163,7 @@ def geojson(claves: tuple[str, ...]) -> dict:
 def excel(claves: tuple[str, ...]) -> bytes:
     """Los registros filtrados en un .xlsx, con las mismas columnas que el CSV."""
     b = (cargar_base().set_index("clave").loc[list(claves)].reset_index()
-         .drop(columns=["grupos", "titular_buscar", "provincia_nombre"]))
+         .drop(columns=COLUMNAS_INTERNAS))
     salida = io.BytesIO()
     with pd.ExcelWriter(salida, engine="openpyxl") as w:
         b.to_excel(w, sheet_name="derechos", index=False)
@@ -173,7 +179,7 @@ def geopackage(claves: tuple[str, ...]) -> bytes:
 
     Usa la geometria original, no la simplificada del mapa."""
     b = (cargar_base().set_index("clave").loc[list(claves)].reset_index()
-         .drop(columns=["grupos", "titular_buscar", "provincia_nombre"]))
+         .drop(columns=COLUMNAS_INTERNAS))
     geoms = gpd.read_parquet(DATA_SNAPSHOT / "geometrias.parquet")[["geom_hash", "geometry"]]
     g = gpd.GeoDataFrame(b.merge(geoms, on="geom_hash", how="left"), geometry="geometry", crs=geoms.crs)
     with tempfile.TemporaryDirectory() as carpeta:
@@ -196,7 +202,15 @@ with st.sidebar:
     f_prov = st.pills("Provincia", provincias, selection_mode="multi", default=provincias)
     f_litio = st.toggle("Solo con litio")
     f_grupos = st.multiselect("Grupo de mineral", [*GRUPOS, SIN_GRUPO],
-                              placeholder="Todos los grupos")
+                              placeholder="Todos los grupos",
+                              help="Cada grupo reúne varios minerales: por ejemplo, Metalíferos "
+                                   "incluye cobre, oro, plata, zinc y plomo, entre otros. Para ver "
+                                   "uno en particular, usá el filtro Mineral.")
+    # De mas a menos frecuente, para que los principales (litio, cobre, oro) queden arriba.
+    f_minerales = st.multiselect(
+        "Mineral", list(base["lista_minerales"].explode().dropna().value_counts().index),
+        placeholder="Todos los minerales",
+        help="Muestra los derechos que mencionan alguno de los minerales elegidos.")
     f_etapas = st.pills("Etapa del proyecto", etapas, selection_mode="multi", default=etapas)
     f_estados = st.multiselect("Estado", sorted(base["estado"].unique()),
                                placeholder="Todos los estados")
@@ -211,6 +225,8 @@ if f_litio:
     filtro &= base["tiene_litio"]
 if f_grupos:
     filtro &= base["grupos"].map(lambda gs: bool(set(gs) & set(f_grupos)))
+if f_minerales:
+    filtro &= base["lista_minerales"].map(lambda ms: bool(set(ms) & set(f_minerales)))
 if f_estados:
     filtro &= base["estado"].isin(f_estados)
 if f_deptos:
@@ -275,7 +291,7 @@ if vista == MAPA:
                  map_provider="carto", map_style=None),  # None: sigue el tema claro/oscuro
         height=620, alt="Mapa de los derechos mineros filtrados, coloreados por etapa")
     st.markdown(" · ".join(
-        [f":{c}[■] {e}" for e, c in zip(ETAPAS, ("orange", "red", "blue"))]
+        [f":{COLORES_LEYENDA[e]}[■] {e}" for e in ETAPAS if e in set(sel["etapa"])]
         + [f":gray[■] {e}" for e in sorted(set(sel["etapa"]) - set(ETAPAS))]))
 
 # --- Tabla ---------------------------------------------------------------------------
@@ -294,7 +310,7 @@ elif vista == TABLA:
         alt="Tabla de los derechos mineros filtrados")
     with st.container(horizontal=True):
         st.download_button(
-            "Descargar CSV", sel.drop(columns=["grupos", "titular_buscar", "provincia_nombre"])
+            "Descargar CSV", sel.drop(columns=COLUMNAS_INTERNAS)
             .to_csv(index=False).encode("utf-8-sig"),
             file_name="catastro_noa_filtrado.csv", mime="text/csv", icon=":material/download:")
         st.download_button(

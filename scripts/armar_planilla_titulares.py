@@ -74,7 +74,7 @@ def tabla_titulares(base: pd.DataFrame) -> pd.DataFrame:
         "superficie_con_litio_ha": g["sup_litio"].sum().round(0),
     })
     etapas = pd.crosstab(b["titular"], b["etapa_proyecto"])
-    for e in ("Exploración", "Explotación", "Canteras y otros"):
+    for e in ("Cateo", "Exploración", "Explotación", "Canteras y otros"):
         t[f"derechos_{e.split()[0].lower()}"] = etapas.get(e, 0)
     t = t.sort_values("superficie_ha", ascending=False)
 

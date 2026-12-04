@@ -37,7 +37,7 @@ def test_texto():
 
 
 @pytest.mark.parametrize("prov, tramite, adm, proy", [
-    ("jujuy", "CATEO", "Cateo", "Exploración"),
+    ("jujuy", "CATEO", "Cateo", "Cateo"),
     ("jujuy", "SOLICITUD DE MINA", "Solicitud de mina", "Exploración"),
     ("jujuy", "MINA CONCEDIDA", "Mina concedida", "Explotación"),
     ("jujuy", "SOLIC. GRUPO MINERO", "Solicitud de grupo minero", "Canteras y otros"),

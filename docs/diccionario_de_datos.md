@@ -24,7 +24,7 @@ Lo genera `uv run python -m catastro_noa` (ver [README](../README.md)).
 | `tramite_original` | texto | Tipo de trámite publicado (Jujuy `rg_tipo`, Salta `tipo`). |
 | `estado_original` | texto | Estado publicado por la fuente. |
 | `etapa_administrativa` | texto | Trámite propio de cada provincia, con nombre prolijo (Cateo, Manifestación, Solicitud de mina, Mina concedida…). |
-| `etapa_proyecto` | texto | Etapa común entre provincias: `Exploración`, `Explotación` o `Canteras y otros`. **Provisoria** hasta que el equipo cierre la planilla de trámites. |
+| `etapa_proyecto` | texto | Etapa común entre provincias: `Cateo`, `Exploración`, `Explotación` o `Canteras y otros`. **Provisoria** hasta que el equipo cierre la planilla de trámites. |
 | `estado` | texto | Estado legal homologado: `Vigente`, `En trámite`, `Vacante`, `Anulado`, `Con recurso`, `Otro`. **Propuesta**, a validar. |
 | `mineral_original` | texto | Campo de mineral tal como lo publica la fuente (limpio de saltos de línea y espacios). |
 | `minerales` | texto | Minerales reconocidos, con nombre canónico, separados por `; ` (ej. `Boratos; Potasio; Litio`). |

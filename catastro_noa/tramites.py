@@ -5,7 +5,7 @@ Se generan dos columnas (criterio acordado con el equipo de investigacion):
   - etapa_administrativa : la categoria propia de cada provincia, prolija
                            (permite detectar avances finos, ej. cateo -> manifestacion).
   - etapa_proyecto       : categoria comun para comparar entre provincias
-                           (Exploración / Explotación / Canteras y otros).
+                           (Cateo / Exploración / Explotación / Canteras y otros).
 Ademas se homologa el estado legal (Vigente / En trámite / Vacante / ...).
 
 Las reglas viven en diccionarios/etapas.csv y diccionarios/estados.csv.

@@ -1,5 +1,5 @@
 provincia,tramite_original,etapa_administrativa,etapa_proyecto,origen,nota
-jujuy,CATEO,Cateo,Exploración,investigadores,
+jujuy,CATEO,Cateo,Cateo,investigadores,
 jujuy,SOLICITUD DE MINA,Solicitud de mina,Exploración,investigadores,
 jujuy,MINA CONCEDIDA,Mina concedida,Explotación,investigadores,
 jujuy,MINA VACANTE SOLICITADA,Mina vacante solicitada,Explotación,investigadores,
@@ -8,7 +8,7 @@ jujuy,SOLIC. GRUPO MINERO,Solicitud de grupo minero,Canteras y otros,investigado
 jujuy,CANTERA,Cantera,Canteras y otros,investigadores,
 jujuy,SERVIDUMBRE,Servidumbre,Canteras y otros,investigadores,
 jujuy,AREA DE RESERVA,Área de reserva,Canteras y otros,investigadores,
-salta,Cateo,Cateo,Exploración,investigadores,
+salta,Cateo,Cateo,Cateo,investigadores,
 salta,Manifestacion,Manifestación,Exploración,investigadores,
 salta,Mina,Mina,Explotación,investigadores,
 salta,Grupo Minero,Grupo minero,Explotación,propuesta,No figura en la planilla

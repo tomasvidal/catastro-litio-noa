@@ -94,14 +94,16 @@ Se generan dos columnas:
   Conserva todo el detalle y permite detectar avances finos, como el pase de cateo a
   manifestación, que funcionan como alerta temprana.
 - **`etapa_proyecto`**: una categoría común para comparar entre provincias (ej. qué
-  zonas pasaron de exploración a explotación entre dos fechas).
+  zonas pasaron de exploración a explotación entre dos fechas). El cateo va como etapa
+  propia, separado de la exploración.
 
 | Provincia | Trámite publicado | Etapa del proyecto |
 |---|---|---|
-| Jujuy | Cateo, Solicitud de mina | Exploración |
+| Jujuy, Salta | Cateo | Cateo |
+| Jujuy | Solicitud de mina | Exploración |
 | Jujuy | Mina concedida, Mina vacante solicitada, Grupo minero* | Explotación |
 | Jujuy | Cantera, Servidumbre, Área de reserva, Solic. grupo minero | Canteras y otros |
-| Salta | Cateo, Manifestación, Zona de investigación geológica minera* | Exploración |
+| Salta | Manifestación, Zona de investigación geológica minera* | Exploración |
 | Salta | Mina, Grupo minero* | Explotación |
 | Salta | Cantera, Servidumbre, Convenio | Canteras y otros |
 
