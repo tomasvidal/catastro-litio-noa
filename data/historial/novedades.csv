@@ -164,3 +164,44 @@ fecha,provincia,clave,nombre,evento,campo,antes,despues
 2026-12-01,jujuy,jujuy:78 L 1992:CARMEN ROSARIO 1 2 Y 3,"CARMEN ROSARIO 1, 2 Y 3",cambio_estado,estado,Vacante,Vigente
 2026-12-01,jujuy,jujuy:78 L 1992:CARMEN ROSARIO 1 2 Y 3,"CARMEN ROSARIO 1, 2 Y 3",cambio_etapa,etapa_administrativa,Mina vacante solicitada,Mina concedida
 2026-12-02,jujuy,jujuy:3010 M 2022:,,cambio_estado,estado,En trámite,Vigente
+2026-12-12,jujuy,jujuy:3697 M 2026:BURRO SOLITARIO,BURRO SOLITARIO,alta,,,
+2026-12-12,salta,salta:033 103427 2022:,,alta,,,
+2026-12-12,salta,salta:143 36356 2010:EL LECHERONAL,EL LECHERONAL,baja,,,
+2026-12-12,salta,salta:18149:DON RENE I,DON RENE I,cambio_geometria,geom_hash,2b4a45558becc585,b42ce1da75e93190
+2026-12-12,salta,salta:18149:DON RENE I,DON RENE I,cambio_superficie,superficie_ha_calculada,10.0804,8.2717
+2026-12-12,salta,salta:18971:SOKO,SOKO,cambio_geometria,geom_hash,c648f6e24b3e299b,f1bcbc57fb3cf0d4
+2026-12-12,salta,salta:18971:SOKO,SOKO,cambio_superficie,superficie_ha_calculada,797.767,288.7053
+2026-12-12,salta,salta:21949:ARIZARO 1,ARIZARO 1,cambio_mineral,minerales,Plata; Oro,Plata; Oro; Litio
+2026-12-12,salta,salta:23105:CATEO,Cateo,baja,,,
+2026-12-12,salta,salta:23105:CATEO#28d5e57e25e171bf,Cateo,alta,,,
+2026-12-12,salta,salta:23105:CATEO#9b8d2c803606ac2a,Cateo,alta,,,
+2026-12-12,salta,salta:23816:ADRIANA 18,ADRIANA 18,cambio_etapa,etapa_administrativa,Manifestación,Mina
+2026-12-12,salta,salta:23816:ADRIANA 18,ADRIANA 18,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-12,salta,salta:24345:INCAHUASI MONCHO II,INCAHUASI MONCHO II,cambio_etapa,etapa_administrativa,Manifestación,Mina
+2026-12-12,salta,salta:24345:INCAHUASI MONCHO II,INCAHUASI MONCHO II,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-12,salta,salta:24349:INCAHUASI MONCHO VI,INCAHUASI MONCHO VI,cambio_etapa,etapa_administrativa,Manifestación,Mina
+2026-12-12,salta,salta:24349:INCAHUASI MONCHO VI,INCAHUASI MONCHO VI,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-12,salta,salta:302 121976 2023:AL CALDERA 4 A DESIGNAR,AL CALDERA 4 - A DESIGNAR,alta,,,
+2026-12-12,salta,salta:302 121976 2023:LA CALDERA 1 JC LOZANO,LA CALDERA 1 - JC LOZANO,alta,,,
+2026-12-12,salta,salta:302 121976 2023:LA CALDERA 2 A DESIGNAR,LA CALDERA 2 - A DESIGNAR,alta,,,
+2026-12-12,salta,salta:302 121976 2023:LA CALDERA 3 MORALES,LA CALDERA 3 - MORALES,alta,,,
+2026-12-12,salta,salta:302 121976 2023:LA CALDERA PUENTE NORTE VIAL,LA CALDERA PUENTE - NORTE VIAL,alta,,,
+2026-12-12,salta,salta:302 121976 2023:LA CALDERA WIERNA A DESIGNAR,LA CALDERA - WIERNA - A DESIGNAR,alta,,,
+2026-12-12,salta,salta:302 121976 2023:WIERNA 2 ABJ,WIERNA 2 - ABJ,alta,,,
+2026-12-12,salta,salta:302 121976 2023:WIERNA 3 AINCO,WIERNA 3 - AINCO,alta,,,
+2026-12-12,salta,salta:302 121976 2023:WIERNA 4 CATTANEO,WIERNA 4 - CATTANEO,alta,,,
+2026-12-12,salta,salta:302 121976 2023:WIERNA LA CALDERA SUR ANTONIO HANNA,WIERNA - LA CALDERA - SUR - ANTONIO HANNA,alta,,,
+2026-12-12,salta,salta:302 121976 2023:WIERNA SUR FIN RYE,WIERNA SUR FIN - RYE,alta,,,
+2026-12-12,salta,salta:302 149130 2021:,RIO ASTILLERO,cambio_expediente,expediente,302-149130/2021,302-220293/2026
+2026-12-12,salta,salta:302 149130 2021:,RIO ASTILLERO,cambio_nombre,nombre,,RIO ASTILLERO
+2026-12-12,salta,salta:302 220293 2026:EL LECHERONAL,EL LECHERONAL,alta,,,
+2026-12-12,salta,salta:727653:DON RICARDO II,DON RICARDO II,cambio_geometria,geom_hash,4f2c2e2fde226a7f,700d55611117feee
+2026-12-12,salta,salta:727653:DON RICARDO II,DON RICARDO II,cambio_superficie,superficie_ha_calculada,1736.4639,1493.7453
+2026-12-12,salta,salta:731439:ROCANOR 3,ROCANOR 3,cambio_etapa,etapa_administrativa,Manifestación,Mina
+2026-12-12,salta,salta:731439:ROCANOR 3,ROCANOR 3,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-12,salta,salta:745461:ROSADO NORTE II,ROSADO NORTE II,cambio_etapa,etapa_administrativa,Manifestación,Mina
+2026-12-12,salta,salta:745461:ROSADO NORTE II,ROSADO NORTE II,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-12,salta,salta:793258:AITANA II,AITANA II,baja,,,
+2026-12-12,salta,salta:804880:CERRO ARCHIBARCA VII,CERRO ARCHIBARCA VII,cambio_etapa,etapa_administrativa,Manifestación,Mina
+2026-12-12,salta,salta:804880:CERRO ARCHIBARCA VII,CERRO ARCHIBARCA VII,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-12,salta,salta:9100:EL PORTAL DE LOS ANDES,EL PORTAL DE LOS ANDES,cambio_titular,titular_clave,LIENDRO MARIA ELSA,LIENDRO GUSTAVO ANGEL
