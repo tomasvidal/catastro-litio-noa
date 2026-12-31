@@ -210,3 +210,61 @@ fecha,provincia,clave,nombre,evento,campo,antes,despues
 2026-12-23,jujuy,jujuy:254 M 2004:SAN JOSE,SAN JOSE,cambio_titular,titular_clave,BARAHONA RUIZ WALTER FEDERICO,BARAHONA HURTADO WALTER ENRIQUE BARAHONA JORGE ORLANDO BARAHONA SONIA MARLENE
 2026-12-23,jujuy,jujuy:337 L 2005:,,cambio_estado,estado,En trámite,Vigente
 2026-12-23,jujuy,jujuy:3701 B 2026:,,alta,,,
+2026-12-31,salta,salta:0090302 207717 2025 0:,,baja,,,
+2026-12-31,salta,salta:13555:DEMASIA RIO GRANDE,DEMASIA RIO GRANDE,baja,,,
+2026-12-31,salta,salta:15652:CAMPAMENTO,Planta,cambio_nombre,nombre,Campamento,Planta
+2026-12-31,salta,salta:17520:JUNCAL,JUNCAL,cambio_titular,titular_clave,IACUZZI FRANCISCO,MINERA CERRO JUNCAL SA
+2026-12-31,salta,salta:18108:ATENA 1,ATENA 1,cambio_estado,estado,Vigente,Vacante
+2026-12-31,salta,salta:19387:IPIZCA I#bbea0f09fbb60c7c,IPIZCA I,cambio_estado,estado,Vacante,Anulado
+2026-12-31,salta,salta:20536:LA ESCONDIDA III,LA ESCONDIDA III,baja,,,
+2026-12-31,salta,salta:21541:MENTA 02#af07d2a6f1e2205e,MENTA 02,baja,,,
+2026-12-31,salta,salta:22159:PAYO LLULLAILLACO,PAYO LLULLAILLACO,baja,,,
+2026-12-31,salta,salta:22247:PAYO ARIADNA,PAYO ARIADNA,baja,,,
+2026-12-31,salta,salta:23409:ROSA 23,ROSA 23,cambio_etapa,etapa_administrativa,Manifestación,Mina
+2026-12-31,salta,salta:23409:ROSA 23,ROSA 23,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-31,salta,salta:24014:TITO XV,TITO XV,cambio_titular,titular_clave,CASTALIA MINING SA,
+2026-12-31,salta,salta:24208:COBRE TRES CENTRAL,COBRE TRES CENTRAL,cambio_etapa,etapa_administrativa,Manifestación,Mina
+2026-12-31,salta,salta:24208:COBRE TRES CENTRAL,COBRE TRES CENTRAL,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-31,salta,salta:251413:CAMINO,Camino,alta,,,
+2026-12-31,salta,salta:302 117365 2022:COMODATO,comodato,alta,,,
+2026-12-31,salta,salta:302 207717 2025 1:EL RODEO,EL RODEO,alta,,,
+2026-12-31,salta,salta:302 216881 2026:SAN ANTONIO I,SAN ANTONIO I,alta,,,
+2026-12-31,salta,salta:302 238603 2026:ARIDOS RUIZ,ARIDOS RUIZ,alta,,,
+2026-12-31,salta,salta:302 40116 2022:ARIDOS RUIZ,ARIDOS RUIZ,baja,,,
+2026-12-31,salta,salta:4423:RIO GRANDE,RIO GRANDE,cambio_geometria,geom_hash,6b55e6077dfa0e9f,6b3fbafbf2253c20
+2026-12-31,salta,salta:4423:RIO GRANDE,RIO GRANDE,cambio_superficie,superficie_ha_calculada,39.765,41.923
+2026-12-31,salta,salta:763709:CATEO,Cateo,baja,,,
+2026-12-31,salta,salta:792775:PICCOLINA I,PICCOLINA I,cambio_etapa,etapa_administrativa,Manifestación,Mina
+2026-12-31,salta,salta:792775:PICCOLINA I,PICCOLINA I,cambio_etapa,etapa_proyecto,Exploración,Explotación
+2026-12-31,salta,salta:798019:CATEO,Cateo,baja,,,
+2026-12-31,salta,salta:798028:CATEO,Cateo,baja,,,
+2026-12-31,salta,salta:803423:CATEO,Cateo,baja,,,
+2026-12-31,salta,salta:839879:CATEO,Cateo,baja,,,
+2026-12-31,salta,salta:839888:CATEO,Cateo,baja,,,
+2026-12-31,salta,salta:961451:LAS TOCAYAS II,LAS TOCAYAS II,baja,,,
+2026-12-31,salta,salta:981371:CATEO,Cateo,alta,,,
+2026-12-31,salta,salta:981863:CATEO,Cateo,alta,,,
+2026-12-31,salta,salta:982750:CAMINO#430f74f293ea9e48,Camino,alta,,,
+2026-12-31,salta,salta:982750:CAMINO#56af475fc3113170,Camino,alta,,,
+2026-12-31,salta,salta:982750:CAMINO#6c476d86cfe5ebe7,Camino,alta,,,
+2026-12-31,salta,salta:982750:CAMINO#718a8dfeb6c6c7f3,Camino,alta,,,
+2026-12-31,salta,salta:982750:CAMINO#8d2eddd247531d68,Camino,alta,,,
+2026-12-31,salta,salta:982750:CAMINO#a0cbb5384fc11b94,Camino,alta,,,
+2026-12-31,salta,salta:982750:CAMINO#aeb87676e364cf65,Camino,alta,,,
+2026-12-31,salta,salta:982750:CAMINO#b68fff7e5c53821f,Camino,alta,,,
+2026-12-31,salta,salta:982757:CAMINO,Camino,alta,,,
+2026-12-31,salta,salta:982758:CAMPAMENTO,Campamento,alta,,,
+2026-12-31,salta,salta:982761:ACOPIO INFRAESTRUCTURA PLANTA,"Acopio,Infraestructura,Planta",alta,,,
+2026-12-31,salta,salta:982761:DIQUE DE COLAS,Dique de Colas,alta,,,
+2026-12-31,salta,salta:982761:ESCOMBRERA INFRAESTRUCTURA,"Escombrera,Infraestructura",alta,,,
+2026-12-31,salta,salta:983126:DIOXI I,DIOXI I,alta,,,
+2026-12-31,salta,salta:983129:DIOXI II,DIOXI II,alta,,,
+2026-12-31,salta,salta:984318:LOYAG I,LOYAG I,alta,,,
+2026-12-31,salta,salta:984319:LOYAG II,LOYAG II,alta,,,
+2026-12-31,salta,salta:984321:LOYAG III,LOYAG III,alta,,,
+2026-12-31,salta,salta:984323:MARCELINO,MARCELINO,alta,,,
+2026-12-31,salta,salta:986072:LOYAG IV,LOYAG IV,alta,,,
+2026-12-31,salta,salta:986073:LOYAG V,LOYAG V,alta,,,
+2026-12-31,salta,salta:987560:JAVER I,JAVER I,alta,,,
+2026-12-31,salta,salta:987796:MACACHA 4,MACACHA 4,alta,,,
+2026-12-31,salta,salta:987930:ASTRA 01,ASTRA 01,alta,,,
