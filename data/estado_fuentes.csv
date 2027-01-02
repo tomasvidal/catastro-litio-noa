@@ -1,3 +1,3 @@
 provincia,ultimo_intento,ultima_descarga_ok,resultado,registros,registros_intento,fuente,detalle
-jujuy,2027-01-01,2027-01-01,ok,1789,1789,mineriajujuy.gob.ar (SHP CATASTRO_MINERO),
-salta,2027-01-01,2027-01-01,ok,3967,3967,geoportal.salta.gob.ar WFS geonode:poligonos_adaf55f39328ff45c8c60e94eb13a7a0,
+jujuy,2027-01-02,2027-01-02,ok,1789,1789,mineriajujuy.gob.ar (SHP CATASTRO_MINERO),
+salta,2027-01-02,2027-01-02,ok,3967,3967,geoportal.salta.gob.ar WFS geonode:poligonos_adaf55f39328ff45c8c60e94eb13a7a0,
